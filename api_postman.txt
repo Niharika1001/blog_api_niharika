@@ -1,0 +1,36 @@
+Test APIs
+
+Get All Posts
+GET
+http://localhost:5000/api/posts
+
+
+Pagination
+GET
+http://localhost:5000/api/posts?page=1&limit=1
+
+Get Post By ID
+GET
+http://localhost:5000/api/posts/1
+
+Create Post
+POST http://localhost:5000/api/posts
+
+Body:
+{
+  "title":"React Hooks Guide",
+  "content":"React hooks are used to manage state and side effects inside functional components.",
+  "author":"Niharika"
+}
+
+
+Update Post
+PUT http://localhost:5000/api/posts/1
+
+Body:
+{
+  "title":"Updated Node JS Guide"
+}
+
+Delete Post
+DELETE http://localhost:5000/api/posts/1
